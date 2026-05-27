@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Afro Digital Studio by Dorcas Obihian — AI film production, video editing, AI content creation, coaching, prompt products, AI studio pictures and brand design." />
+  <meta name="theme-color" content="#07133F" />
+  <title>Afro Digital Studio | AI Film Production, Coaching & Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#07133F;
+      --navy-2:#0C1A54;
+      --pink:#FF1685;
+      --pink-2:#FF4DA1;
+      --cream:#F4ECE8;
+      --cream-2:#FFF8F5;
+      --ink:#172033;
+      --muted:#657087;
+      --line:rgba(7,19,63,.12);
+      --white:#fff;
+      --shadow:0 24px 70px rgba(7,19,63,.18);
+      --shadow-pink:0 26px 80px rgba(255,22,133,.22);
+      --radius:28px;
+      --max:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      color:var(--ink);
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:
+        radial-gradient(circle at 8% 5%, rgba(255,22,133,.12), transparent 26rem),
+        radial-gradient(circle at 92% 8%, rgba(7,19,63,.12), transparent 28rem),
+        linear-gradient(180deg,var(--cream-2),#fff 44%,#fff);
+      overflow-x:hidden;
+    }
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(var(--max),calc(100% - 40px));margin-inline:auto}
+    .nav{
+      position:sticky;top:0;z-index:50;
+      background:rgba(255,248,245,.78);
+      backdrop-filter: blur(18px);
+      border-bottom:1px solid rgba(7,19,63,.08);
+    }
+    .nav-inner{height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.04em;color:var(--navy)}
+    .brand-mark{
+      width:54px;height:54px;border-radius:18px;
+      background:linear-gradient(135deg,var(--navy),var(--pink));
+      box-shadow:0 14px 36px rgba(7,19,63,.2);
+      display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px;
+    }
+    .brand small{display:block;letter-spacing:.22em;text-transform:uppercase;font-size:10px;color:var(--pink);margin-top:2px}
+    .links{display:flex;align-items:center;gap:22px;color:#4d576e;font-weight:700;font-size:14px}
+    .links a:hover{color:var(--pink)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      border:0;border-radius:999px;padding:14px 20px;
+      font-weight:900;letter-spacing:-.01em;cursor:pointer;
+      transition:.25s ease;white-space:nowrap;
+    }
+    .btn-primary{background:linear-gradient(135deg,var(--pink),#ff66b3);color:#fff;box-shadow:var(--shadow-pink)}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 34px 90px rgba(255,22,133,.28)}
+    .btn-dark{background:var(--navy);color:#fff;box-shadow:0 24px 70px rgba(7,19,63,.24)}
+    .btn-ghost{border:1px solid var(--line);background:rgba(255,255,255,.72);color:var(--navy)}
+    .mobile-toggle{display:none;background:transparent;border:0;color:var(--navy);font-size:28px}
+    .hero{position:relative;padding:84px 0 70px;isolation:isolate}
+    .hero::before{
+      content:"";position:absolute;inset:20px -12% auto auto;width:520px;height:520px;border-radius:50%;
+      background:radial-gradient(circle,rgba(255,22,133,.22),transparent 64%);
+      z-index:-1;filter:blur(4px);
+    }
+    .hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:48px}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:8px 13px;border:1px solid rgba(255,22,133,.25);
+      border-radius:999px;background:rgba(255,255,255,.7);
+      color:var(--navy);font-size:13px;font-weight:900;
+      box-shadow:0 12px 36px rgba(7,19,63,.08)
+    }
+    .dot{width:9px;height:9px;border-radius:999px;background:var(--pink);box-shadow:0 0 0 7px rgba(255,22,133,.12)}
+    h1,h2,h3{margin:0;color:var(--navy);letter-spacing:-.055em}
+    h1{font-family:"Playfair Display",serif;font-size:clamp(48px,7vw,88px);line-height:.95;margin-top:24px}
+    .gradient-text{background:linear-gradient(135deg,var(--navy),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:clamp(17px,2vw,21px);line-height:1.75;color:#4d576e;margin:24px 0 28px;max-width:680px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+    .trust-row{display:flex;flex-wrap:wrap;gap:10px}
+    .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(255,255,255,.75);border-radius:999px;padding:10px 12px;font-size:13px;font-weight:800;color:#48536a}
+    .hero-card{
+      position:relative;border-radius:42px;padding:18px;
+      background:linear-gradient(145deg,rgba(255,255,255,.84),rgba(255,255,255,.38));
+      border:1px solid rgba(255,255,255,.86);
+      box-shadow:var(--shadow);
+    }
+    .hero-card::after{
+      content:"";position:absolute;right:-34px;bottom:40px;width:180px;height:180px;
+      border-radius:50%;background:linear-gradient(135deg,var(--pink),transparent);
+      filter:blur(18px);opacity:.35;z-index:-1;
+    }
+    .photo-wrap{border-radius:32px;overflow:hidden;position:relative;background:#ddd;min-height:560px}
+    .photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center top}
+    .floating-logo{
+      position:absolute;left:18px;right:18px;bottom:18px;
+      background:rgba(255,248,245,.9);backdrop-filter:blur(16px);
+      border:1px solid rgba(255,255,255,.8);
+      border-radius:28px;padding:16px;box-shadow:0 20px 60px rgba(7,19,63,.18)
+    }
+    .floating-logo img{width:270px;margin:auto;filter:drop-shadow(0 14px 20px rgba(7,19,63,.22))}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+    .stat{border:1px solid var(--line);background:rgba(255,255,255,.72);border-radius:24px;padding:20px;box-shadow:0 12px 34px rgba(7,19,63,.06)}
+    .stat b{display:block;color:var(--navy);font-size:28px;letter-spacing:-.06em}
+    .stat span{color:var(--muted);font-size:13px;font-weight:800}
+    section{padding:86px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:34px}
+    .section-kicker{font-weight:950;color:var(--pink);letter-spacing:.18em;text-transform:uppercase;font-size:12px;margin-bottom:12px}
+    h2{font-family:"Playfair Display",serif;font-size:clamp(34px,5vw,58px);line-height:1}
+    .section-head p{max-width:560px;color:var(--muted);line-height:1.72;margin:0;font-size:16px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{
+      background:rgba(255,255,255,.78);
+      border:1px solid rgba(7,19,63,.09);
+      border-radius:var(--radius);padding:26px;box-shadow:0 18px 60px rgba(7,19,63,.08);
+      transition:.25s ease;position:relative;overflow:hidden;
+    }
+    .card:hover{transform:translateY(-5px);box-shadow:0 28px 80px rgba(7,19,63,.13)}
+    .card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--pink),var(--navy));opacity:.9}
+    .icon{
+      width:54px;height:54px;border-radius:18px;display:grid;place-items:center;
+      background:linear-gradient(135deg,rgba(255,22,133,.14),rgba(7,19,63,.1));
+      color:var(--pink);font-size:24px;margin-bottom:18px;
+    }
+    .card h3{font-size:23px;letter-spacing:-.04em;margin-bottom:10px}
+    .card p{color:var(--muted);line-height:1.72;margin:0}
+    .list{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#4d576e;font-weight:700}
+    .list li{display:flex;gap:9px;align-items:flex-start}
+    .list li::before{content:"✓";color:var(--pink);font-weight:950}
+    .dark-band{
+      background:
+        radial-gradient(circle at 15% 8%, rgba(255,22,133,.25), transparent 26rem),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,.08), transparent 20rem),
+        linear-gradient(135deg,#040B25,var(--navy),#0E1E5D);
+      color:#fff;border-radius:46px;padding:56px;overflow:hidden;position:relative;
+      box-shadow:0 40px 100px rgba(7,19,63,.28)
+    }
+    .dark-band h2,.dark-band h3{color:#fff}
+    .dark-band p{color:rgba(255,255,255,.72)}
+    .portfolio-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}
+    .showcase{
+      min-height:430px;border-radius:34px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;
+      background:linear-gradient(135deg,rgba(255,22,133,.92),rgba(7,19,63,.96)), url('assets/brand-logo-original.png') center/cover;
+      color:#fff;position:relative;overflow:hidden;
+    }
+    .showcase::after{content:"";position:absolute;right:-80px;bottom:-80px;width:330px;height:330px;border-radius:50%;background:rgba(255,255,255,.12)}
+    .tag{display:inline-flex;width:max-content;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.12);border-radius:999px;padding:9px 12px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+    .showcase h3{font-size:44px;line-height:1;margin-top:130px}
+    .mini-work{display:grid;gap:18px}
+    .work-card{border-radius:32px;padding:24px;min-height:206px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 60px rgba(7,19,63,.08);display:flex;flex-direction:column;justify-content:space-between}
+    .work-card:nth-child(2){background:linear-gradient(135deg,#fff,var(--cream))}
+    .work-card b{font-size:15px;color:var(--pink)}
+    .work-card h3{font-size:28px;margin-top:10px}
+    .courses{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:stretch}
+    .certificate{
+      border-radius:36px;padding:32px;background:linear-gradient(135deg,#fff,var(--cream));
+      border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden;
+    }
+    .certificate::before{content:"";position:absolute;right:-40px;top:-40px;width:220px;height:220px;border-radius:50%;background:rgba(255,22,133,.12)}
+    .seal{width:86px;height:86px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--navy),var(--pink));color:#fff;font-weight:950;font-size:28px;box-shadow:0 20px 60px rgba(255,22,133,.25);margin-bottom:36px}
+    .certificate h3{font-family:"Playfair Display",serif;font-size:42px}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .price-card{background:#fff;border:1px solid var(--line);border-radius:32px;padding:28px;box-shadow:0 16px 50px rgba(7,19,63,.08);position:relative}
+    .price-card.featured{background:linear-gradient(135deg,var(--navy),#101F60);color:#fff;transform:scale(1.02);box-shadow:0 30px 90px rgba(7,19,63,.26)}
+    .price-card.featured h3,.price-card.featured .price{color:#fff}
+    .price-card.featured p,.price-card.featured li{color:rgba(255,255,255,.75)}
+    .price{font-size:42px;font-weight:950;color:var(--navy);letter-spacing:-.06em;margin:20px 0 4px}
+    .note{font-size:13px;color:var(--muted);line-height:1.6}
+    .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    blockquote{margin:0;color:#4d576e;line-height:1.72}
+    .reviewer{display:flex;align-items:center;gap:12px;margin-top:18px;font-weight:900;color:var(--navy)}
+    .avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--navy));color:#fff;display:grid;place-items:center;font-weight:950}
+    .students{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .student{border-radius:24px;padding:20px;background:rgba(255,255,255,.75);border:1px solid var(--line);text-align:center;box-shadow:0 12px 34px rgba(7,19,63,.06)}
+    .student .avatar{margin:0 auto 12px}
+    .faq{display:grid;gap:12px;max-width:860px;margin:auto}
+    details{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px 22px;box-shadow:0 12px 34px rgba(7,19,63,.05)}
+    summary{cursor:pointer;font-weight:950;color:var(--navy);font-size:17px}
+    details p{color:var(--muted);line-height:1.72;margin:14px 0 0}
+    .cta{
+      text-align:center;border-radius:46px;padding:70px 28px;
+      background:
+        linear-gradient(135deg,rgba(7,19,63,.88),rgba(7,19,63,.76)),
+        url('assets/brand-logo-original.png') center/cover;
+      color:#fff;box-shadow:0 38px 100px rgba(7,19,63,.28)
+    }
+    .cta h2{color:#fff}
+    .cta p{color:rgba(255,255,255,.78);max-width:720px;margin:18px auto 28px;line-height:1.72}
+    footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-weight:700}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+    .reveal.in{opacity:1;transform:translateY(0)}
+    @media (max-width:980px){
+      .hero-grid,.courses,.portfolio-grid{grid-template-columns:1fr}
+      .grid-3,.pricing-grid,.review-grid{grid-template-columns:1fr 1fr}
+      .students,.stats{grid-template-columns:1fr 1fr}
+      .links{display:none;position:absolute;left:20px;right:20px;top:82px;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:var(--shadow)}
+      .links.open{display:flex}
+      .mobile-toggle{display:block}
+      .photo-wrap{min-height:480px}
+    }
+    @media (max-width:640px){
+      .container{width:min(100% - 26px,var(--max))}
+      .hero{padding-top:52px}
+      .grid-3,.pricing-grid,.review-grid,.students,.stats{grid-template-columns:1fr}
+      .section-head{display:block}
+      .section-head p{margin-top:14px}
+      .dark-band{padding:32px 20px;border-radius:32px}
+      .showcase h3{font-size:34px}
+      .nav-inner{height:70px}
+      .brand span{font-size:14px}
+      .brand-mark{width:48px;height:48px}
+      h1{font-size:46px}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Afro Digital Studio home">
+        <span class="brand-mark">AD</span>
+        <span>Afro Digital Studio <small>AI Film · Design · Coaching</small></span>
+      </a>
+      <button class="mobile-toggle" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+      <div class="links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#academy">Academy</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#reviews">Reviews</a>
+        <a class="btn btn-primary" href="#contact">Work With Dorcas</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span> CAC Registered Creative AI Brand</span>
+          <h1>AI films, studio visuals and coaching built for <span class="gradient-text">global visibility.</span></h1>
+          <p class="lead">I’m <strong>Dorcas Obihian</strong>, Founder and CEO of <strong>Afro Digital Studio</strong>. I help creators, brands and students produce human-feeling AI films, premium content, professional studio pictures, flyers and high-detail prompts that look original, cinematic and commercially ready.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Start a Project →</a>
+            <a class="btn btn-ghost" href="#portfolio">View Portfolio</a>
+          </div>
+          <div class="trust-row">
+            <span class="pill">✨ AI Film Producer</span>
+            <span class="pill">🎬 Video Editor</span>
+            <span class="pill">🏆 Student Certificate</span>
+            <span class="pill">🌍 National & Global Vision</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>1M+</b><span>student vision</span></div>
+            <div class="stat"><b>CAC</b><span>registered brand</span></div>
+            <div class="stat"><b>8K</b><span>studio-quality visuals</span></div>
+            <div class="stat"><b>360°</b><span>creative AI services</span></div>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <div class="photo-wrap">
+            <img src="assets/dorcas-obihian-founder.jpg" alt="Dorcas Obihian, Founder and CEO of Afro Digital Studio">
+            <div class="floating-logo">
+              <img src="assets/afro-digital-studio-logo-transparent.png" alt="Afro Digital Studio logo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">What Afro Digital Studio Does</div>
+            <h2>Creative AI services with a premium studio standard.</h2>
+          </div>
+          <p>From film scenes to brand visuals, every service is designed to make your content look intentional, polished and difficult to ignore.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="icon">🎬</div>
+            <h3>AI Film Production</h3>
+            <p>Cinematic AI story visuals, reels, scene prompts, character consistency systems and production-ready creative direction.</p>
+            <ul class="list"><li>AI movie scenes</li><li>Story prompts and shot direction</li><li>Human-feeling realism</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon">✂️</div>
+            <h3>Video Editing & Content</h3>
+            <p>Short-form video content, storytelling edits, social media reels and creator-focused video polish for stronger retention.</p>
+            <ul class="list"><li>Reels and promo edits</li><li>Content strategy</li><li>Brand storytelling</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon">🧠</div>
+            <h3>AI Coaching</h3>
+            <p>Online coaching for students who want to master AI film creation, studio images, prompt writing and monetizable content skills.</p>
+            <ul class="list"><li>Beginner to advanced classes</li><li>Certificate issued</li><li>Practical assignments</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon">🖼️</div>
+            <h3>Professional Studio Pix Prompts</h3>
+            <p>Highly detailed prompts for birthdays, bridal shoots, corporate portraits, fashion, pregnancy, anniversary and luxury editorials.</p>
+            <ul class="list"><li>Occasion-based prompt packs</li><li>Identity-lock prompts</li><li>8K realism direction</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon">🎨</div>
+            <h3>AI Flyer Design</h3>
+            <p>Bold, clean and persuasive flyers for promos, birthdays, courses, product launches, personal brands and online businesses.</p>
+            <ul class="list"><li>Sales flyers</li><li>Event designs</li><li>Brand campaign visuals</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="icon">👑</div>
+            <h3>Brand Positioning</h3>
+            <p>Creative direction that helps Afro Digital Studio and client brands look premium, organized and trustworthy online.</p>
+            <ul class="list"><li>Offer structure</li><li>Visual consistency</li><li>Recognition-focused strategy</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="dark-band reveal">
+          <div class="section-head" style="margin-bottom:0">
+            <div>
+              <div class="section-kicker">Signature Promise</div>
+              <h2>AI content that still feels human, emotional and original.</h2>
+            </div>
+            <p>Afro Digital Studio is positioned for creators and businesses who want more than random AI output. We build visuals with story, composition, lighting, style, emotion, character consistency and brand direction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Portfolio / Gallery</div>
+            <h2>Showcase the work, the style and the transformation.</h2>
+          </div>
+          <p>Replace the demo cards below with live videos, before-and-after images, flyers and prompt result galleries.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="showcase reveal">
+            <span class="tag">Featured AI Film Project</span>
+            <div>
+              <h3>Emotion-led AI movie scenes with consistent characters.</h3>
+              <p style="max-width:620px;line-height:1.72;color:rgba(255,255,255,.82)">Cinematic reels, story arcs, scene prompts and visual direction created for online audiences who love drama, faith, lifestyle and African storytelling.</p>
+            </div>
+          </article>
+          <div class="mini-work">
+            <article class="work-card reveal"><div><b>01 / Studio Pix</b><h3>Luxury portrait prompts for any occasion.</h3></div><p class="note">Corporate, birthday, bridal, anniversary, fashion and lifestyle looks.</p></article>
+            <article class="work-card reveal"><div><b>02 / Design</b><h3>Premium AI flyers and launch visuals.</h3></div><p class="note">Clean sales graphics, offer flyers and social media announcement designs.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="academy">
+      <div class="container courses">
+        <div class="certificate reveal">
+          <div class="seal">AD</div>
+          <div class="section-kicker">Afro Digital Academy</div>
+          <h3>Students learn. Students create. Students receive proof.</h3>
+          <p style="color:var(--muted);line-height:1.72">Your certificate program can be presented here with course levels, modules, assignments, community access and final project showcase.</p>
+          <ul class="list"><li>AI film creation and prompt mastery</li><li>AI studio picture creation</li><li>Content creation and monetization basics</li><li>Beautiful completion certificate</li></ul>
+        </div>
+        <div class="grid-3" style="grid-template-columns:1fr 1fr">
+          <article class="card reveal"><div class="icon">📚</div><h3>Course Modules</h3><p>Prompt writing, camera direction, lighting, image-to-video, consistency, editing and publishing.</p></article>
+          <article class="card reveal"><div class="icon">🧪</div><h3>Practical Tasks</h3><p>Students submit real film scenes, studio pictures and branded content for correction.</p></article>
+          <article class="card reveal"><div class="icon">💼</div><h3>Business Skills</h3><p>How to package prompt services, content offers, AI design products and online coaching.</p></article>
+          <article class="card reveal"><div class="icon">🌟</div><h3>Recognition Path</h3><p>Student spotlights, testimonials and gallery features help build trust and visibility.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Pricing Table</div>
+            <h2>Clear packages for clients and students.</h2>
+          </div>
+          <p>These are polished starter prices. Your developer can edit the amounts anytime inside the HTML.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Prompt Packs</h3>
+            <p class="note">For creators who want premium AI studio photo prompts.</p>
+            <div class="price">₦15k+</div>
+            <ul class="list"><li>Detailed identity-lock prompts</li><li>Occasion-based styles</li><li>Clear camera and lighting direction</li></ul>
+            <a class="btn btn-ghost" href="#contact" style="margin-top:20px;width:100%">Order Prompts</a>
+          </article>
+          <article class="price-card featured reveal">
+            <h3>AI Film Coaching</h3>
+            <p class="note">For students who want guided training and certificate.</p>
+            <div class="price">₦50k+</div>
+            <ul class="list"><li>Live or recorded lessons</li><li>Assignments and correction</li><li>Certificate of completion</li></ul>
+            <a class="btn btn-primary" href="#contact" style="margin-top:20px;width:100%">Join Class</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>Creative Studio Project</h3>
+            <p class="note">For brands that need visuals, reels and content direction.</p>
+            <div class="price">Custom</div>
+            <ul class="list"><li>AI film scenes</li><li>Flyers and visuals</li><li>Editing and campaign support</li></ul>
+            <a class="btn btn-ghost" href="#contact" style="margin-top:20px;width:100%">Request Quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Reviews</div>
+            <h2>What students and clients can say.</h2>
+          </div>
+          <p>Replace these sample testimonials with real reviews, screenshots or video feedback.</p>
+        </div>
+        <div class="review-grid">
+          <article class="card reveal"><blockquote>“The training made AI film creation simple. I finally understood how to get consistent characters and emotional scenes.”</blockquote><div class="reviewer"><span class="avatar">A</span> Student Review</div></article>
+          <article class="card reveal"><blockquote>“Her prompts are extremely detailed. The studio pictures came out clean, realistic and professional.”</blockquote><div class="reviewer"><span class="avatar">B</span> Prompt Buyer</div></article>
+          <article class="card reveal"><blockquote>“Afro Digital Studio helped me package my offer visually. My flyer looked premium and easy to understand.”</blockquote><div class="reviewer"><span class="avatar">C</span> Brand Client</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Past Students</div>
+            <h2>Build proof with student spotlights.</h2>
+          </div>
+          <p>Add student names, course batch, certificates, projects and success stories here.</p>
+        </div>
+        <div class="students">
+          <div class="student reveal"><div class="avatar">01</div><strong>Batch 01 Graduate</strong><p class="note">AI Film Creation</p></div>
+          <div class="student reveal"><div class="avatar">02</div><strong>Batch 02 Graduate</strong><p class="note">Studio Pix Prompting</p></div>
+          <div class="student reveal"><div class="avatar">03</div><strong>Featured Student</strong><p class="note">Content Creation</p></div>
+          <div class="student reveal"><div class="avatar">04</div><strong>Top Project</strong><p class="note">AI Movie Reel</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="dark-band reveal">
+          <div class="section-kicker">About the Founder</div>
+          <h2>Dorcas Obihian is building an AI creative brand for African excellence.</h2>
+          <p style="max-width:880px;line-height:1.85">As a professional AI film producer, video editor, content creator, graphics designer and online coach, Dorcas created Afro Digital Studio to train millions of students and help brands present themselves with world-class AI visuals. The mission is simple: make AI creativity look premium, human, trustworthy and commercially powerful.</p>
+          <div class="trust-row" style="margin-top:24px">
+            <span class="pill" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.18)">Founder & CEO</span>
+            <span class="pill" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.18)">Professional AI Film Producer</span>
+            <span class="pill" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.18)">Online Coach</span>
+            <span class="pill" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.18)">CAC Registered</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal" style="display:block;text-align:center">
+          <div class="section-kicker">FAQ</div>
+          <h2>Questions clients and students ask.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal"><summary>Do you offer AI film training for beginners?</summary><p>Yes. The academy can be structured from beginner to advanced level, with practical assignments and a completion certificate.</p></details>
+          <details class="reveal"><summary>Can I order prompts for a specific occasion?</summary><p>Yes. Prompt packs can be created for corporate portraits, bridal shoots, birthdays, anniversary, fashion editorials, maternity, brand shoots and more.</p></details>
+          <details class="reveal"><summary>Can Afro Digital Studio create content for my brand?</summary><p>Yes. The studio can support AI visuals, promotional flyers, reels, scene concepts, video edits and campaign direction.</p></details>
+          <details class="reveal"><summary>Can this website be connected to afrodigitalstudio.live?</summary><p>Yes. A developer can upload this folder to hosting and connect it to your domain through your domain DNS or hosting dashboard.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="section-kicker">Work With Afro Digital Studio</div>
+          <h2>Ready to build content that looks premium and unforgettable?</h2>
+          <p>Book a project, join the AI film class, order prompt packs, request a flyer, or invite Dorcas Obihian for brand collaborations and speaking opportunities.</p>
+          <div class="hero-actions" style="justify-content:center;margin-bottom:0">
+            <a class="btn btn-primary" href="mailto:hello@afrodigitalstudio.live">Email Afro Digital Studio</a>
+            <a class="btn btn-ghost" href="https://afrodigitalstudio.live" target="_blank" rel="noreferrer" style="color:#fff;border-color:rgba(255,255,255,.32);background:rgba(255,255,255,.12)">Visit Domain</a>
+          </div>
+          <p class="note" style="color:rgba(255,255,255,.62);margin-top:18px">Developer note: replace the email, WhatsApp link, payment links and gallery media with final live details.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Afro Digital Studio. All rights reserved.</div>
+      <div>afrodigitalstudio.live · AI Film · Design · Coaching</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver((entries)=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){ entry.target.classList.add('in'); observer.unobserve(entry.target); }
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
